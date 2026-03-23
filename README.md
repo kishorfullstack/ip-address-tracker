@@ -35,7 +35,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [https://www.frontendmentor.io/solutions/ip-address-tracker-using-bootstrap-jquery-and-leafletjs-with-oops-1jLST_e1s](https://www.frontendmentor.io/solutions/ip-address-tracker-using-bootstrap-jquery-and-leafletjs-with-oops-1jLST_e1s)
-- Live Site URL: [https://vatsalsinghkv.github.io/ip-address-tracker](https://vatsalsinghkv.github.io/ip-address-tracker/)
+- Live Site URL: [https://ip-address-tracker-zeta-ten.vercel.app/](https://ip-address-tracker-zeta-ten.vercel.app//)
 
 ## My process
 
@@ -158,13 +158,6 @@ L.marker([lat, lon], {
 - [GeeksForGeeks](https://www.geeksforgeeks.org/) - This is amazing website for articles, snippets, projects, algorithms etc.
 - [MDN Docs](https://developer.mozilla.org/en-US/) - This is an amazing reference which helped me finally understand detailed concepts like data- attr, aria attr, input range etc.
 
-## Author
-
-- Frontend Mentor - [@vatsalsinghkv](https://www.frontendmentor.io/profile/vatsalsinghkv)
-- Github - [@vatsalsinghkv](https://github.com/vatsalsinghkv)
-- Twitter - [@vatsalsinghkv](https://www.twitter.com/vatsalsinghkv)
-- Instagram - [@vatsal.sing.hkv](https://www.instagram.com/vatsal.singh.kv)
-- Facebook - [@vatsalsinghkv](https://www.facebook.com/vatsal.singh.kv)
 
 ## Acknowledgments
 
